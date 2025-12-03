@@ -128,7 +128,7 @@ export default function App() {
         {view === 'home' && (
           <div className="space-y-6 animate-fadeIn">
             <div className="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl p-6 shadow-lg shadow-indigo-900/20">
-              <h2 className="text-2xl font-bold mb-2">¡Hola, Emir! 👋</h2>
+              <h2 className="text-2xl font-bold mb-2">¡Holaa!</h2>
               <p className="text-indigo-100 text-sm mb-4">
                 Hoy es un buen día para dominar las proporciones y razones.
               </p>
